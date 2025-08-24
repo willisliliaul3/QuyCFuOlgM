@@ -1,0 +1,10 @@
+import random
+
+num_list = []
+
+for i in range(10):
+    num = random.randint(1, 100)
+    if num % 2 == 0:
+        num_list.append(num)
+
+print(num_list)
